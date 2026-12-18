@@ -6,6 +6,6 @@
     "documentation": "https://github.com/AlexandrErohin/home-assistant-tplink-router",
     "iot_class": "local_polling",
     "issue_tracker": "https://github.com/ov1d1u/home-assistant-tplink-router/issues",
-    "requirements": ["https://github.com/ov1d1u/TP-Link-Archer-C6U/archive/9bfac1ae502b0778fd0ea6f58e849f4f1b68ca09.zip#tplinkrouterc6u==5.47.0.post1"],
-    "version": "2.53.0.post1"
+    "requirements": ["https://github.com/ov1d1u/TP-Link-Archer-C6U/archive/7634a8f726522b8ba889e86e6056016405a2fe41.zip#tplinkrouterc6u==5.47.0.post2"],
+    "version": "2.53.0.post2"
   }
