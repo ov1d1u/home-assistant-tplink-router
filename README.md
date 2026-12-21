@@ -1,4 +1,4 @@
-> **Test fork.** Temporary build of [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) with TL-WA850RE support from [this library pull request](https://github.com/AlexandrErohin/TP-Link-Archer-C6U/pull/310). Use the original unless you are testing that device.
+> **Test fork.** Temporary build of [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) with the TL-WA850RE support [merged into the library](https://github.com/AlexandrErohin/TP-Link-Archer-C6U/pull/310) but not released yet, plus an LED switch. Use the original unless you are testing that device.
 
 # Tp-Link router integration for Home Assistant (supports also Mercusys router)
 [![version](https://img.shields.io/github/manifest-json/v/AlexandrErohin/home-assistant-tplink-router?filename=custom_components%2Ftplink_router%2Fmanifest.json&color=slateblue)](https://github.com/AlexandrErohin/home-assistant-tplink-router/releases/latest)
